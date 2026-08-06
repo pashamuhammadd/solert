@@ -1,0 +1,15 @@
+{
+  "name": "@solert/config",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared TypeScript, ESLint, and Tailwind presets used across all Solert apps and packages.",
+  "license": "MIT",
+  "exports": {
+    "./tsconfig/*": "./tsconfig/*",
+    "./eslint/*": "./eslint/*"
+  },
+  "files": [
+    "tsconfig",
+    "eslint"
+  ]
+}

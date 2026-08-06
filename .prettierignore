@@ -1,0 +1,12 @@
+node_modules
+.next
+dist
+out
+build
+coverage
+.turbo
+pnpm-lock.yaml
+*.md
+!README.md
+grant-agentic-engineering/**/*.md
+docs/**/*.md

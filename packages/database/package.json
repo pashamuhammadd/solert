@@ -1,0 +1,25 @@
+{
+  "name": "@solert/database",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Supabase client factory, database types, and data-access layer for Solert.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist .turbo"
+  },
+  "dependencies": {
+    "@solert/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@supabase/supabase-js": "^2.47.0"
+  },
+  "peerDependencies": {
+    "@supabase/supabase-js": "^2.47.0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "moduleDetection": "force",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "exactOptionalPropertyTypes": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": false,
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": true,
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@solert/ai": ["packages/ai/src/index.ts"],
+      "@solert/ai/*": ["packages/ai/src/*"],
+      "@solert/blockchain": ["packages/blockchain/src/index.ts"],
+      "@solert/blockchain/*": ["packages/blockchain/src/*"],
+      "@solert/database": ["packages/database/src/index.ts"],
+      "@solert/database/*": ["packages/database/src/*"],
+      "@solert/shared": ["packages/shared/src/index.ts"],
+      "@solert/shared/*": ["packages/shared/src/*"],
+      "@solert/config/*": ["packages/config/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist", ".next", "coverage", ".turbo"]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@solert/ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-generated transaction summaries, spam/suspicious token detection, and daily wallet digests.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist .turbo"
+  },
+  "dependencies": {
+    "@solert/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "openai": "^4.77.0",
+    "@anthropic-ai/sdk": "^0.32.0"
+  }
+}
